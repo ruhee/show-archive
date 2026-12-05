@@ -450,6 +450,7 @@
 1. Henri Fabergé and the Adorables
 1. Herbie Hancock
 1. Hey Rosetta!
+1. Hiding Places
 1. The Highest Order x3
 1. High Home x2
 1. Hiroki Tanaka
@@ -1117,7 +1118,7 @@
 1. Wilco x2
 1. Wild Domestic x2
 1. The Wilderness of Manitoba
-1. Wild Pink x2
+1. Wild Pink x3
 1. Will Currie & the Country French x3
 1. William Carn Quintet
 1. William Elliot Whitmore
