@@ -229,6 +229,7 @@
 1. The Cool Hands
 1. Corin Raymond
 1. Cory Branan x2
+1. Counterpoint Community Orchestra
 1. Courtney Gilmour
 1. The Courtneys
 1. Cousins
