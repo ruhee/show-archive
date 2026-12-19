@@ -352,7 +352,7 @@
 1. Evelyn Glennie
 1. Ever Bloom
 1. Ever Since We Met
-1. Exultate Chamber Singers
+1. Exultate Chamber Singers x2
 1. Eyeballs
 1. Faith Healer
 1. Faiyaz and the Wasted Chances
