@@ -634,6 +634,7 @@
 1. Lianne La Havas
 1. Lia Pappas-Kemps
 1. Lido Pimienta
+1. Like Pacific
 1. LILIM
 1. Lily Frost
 1. Lindsay Ell
@@ -868,6 +869,7 @@
 1. Rajiv Thavanathan
 1. Random Access
 1. Rapport
+1. Rarity
 1. Ratboys x3
 1. Ray LaMontagne
 1. Ray Price
